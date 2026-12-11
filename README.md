@@ -1,7 +1,6 @@
 ### EX8 Web Scraping On E-commerce platform using BeautifulSoup
 
-### AIM: 
-To perform Web Scraping on Amazon using (beautifulsoup) Python.
+### AIM: To perform Web Scraping on Amazon using (beautifulsoup) Python.
 ### Description: 
 <div align = "justify">
 Web scraping is the process of extracting data from various websites and parsing it. In other words, it’s a technique 
@@ -74,6 +73,7 @@ else:
     print('No products found.')
 
 ```
+
 ### COMPLETE CODE:
 ```
 
@@ -142,13 +142,20 @@ if __name__ == "__main__":
     products = get_snapdeal_products(search_query)
     visualize_product_data(products)
 ```
-### Output:
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
 
-![alt text](image-4.png)
+### Output:
+
+<img width="923" height="513" alt="image" src="https://github.com/user-attachments/assets/9f84d237-3f75-40ae-b0fa-5dfa9d588321" />
+
+<img width="940" height="515" alt="image" src="https://github.com/user-attachments/assets/4a8bf849-cecf-4432-bfd9-5b4f41df8814" />
+
+<img width="936" height="517" alt="image" src="https://github.com/user-attachments/assets/c12695a0-3209-4afa-9b39-d3adde5e229d" />
+
+<img width="921" height="337" alt="image" src="https://github.com/user-attachments/assets/fa4cc4cc-1d3c-43c0-8146-9b2190316b0e" />
+
+<img width="792" height="523" alt="image" src="https://github.com/user-attachments/assets/7236a033-955b-4d41-ae72-6eb0f5a6a7d8" />
+
 
 ### Result:
+
 Thus, the Web Scraping on Amazon using (beautifulsoup) Python was performed successfully.
